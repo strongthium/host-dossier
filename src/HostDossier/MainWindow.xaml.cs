@@ -53,6 +53,7 @@ public partial class MainWindow : Window
             if (Program.StartView is { } view) currentKey = view;
             if (Program.StartView == "settings") SettingsNav.IsChecked = true;
             if (Program.StartView == "history") HistoryNav.IsChecked = true;
+            if (Program.StartView == "about") AboutNav.IsChecked = true;
             Refresh(force: true);
         }
         else if (Program.OpenFile is { } report)
