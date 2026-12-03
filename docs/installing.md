@@ -16,9 +16,9 @@ from [`public/`](../public), which always holds the latest build.
 
 | File | What it is | Needs |
 |---|---|---|
-| `host-dossier.exe` | The window, for Windows 10 and 11 | The [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) |
-| `host-dossier-cli.exe` | The command line, for Windows | The .NET 10 Runtime |
-| `host-dossier-cli` | The command line, for Linux (x64) | The .NET 10 Runtime, and OpenSSL 3 |
+| `host-dossier.exe` | The window, for Windows 10 and 11 | The [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) or a later one |
+| `host-dossier-cli.exe` | The command line, for Windows | The .NET 10 Runtime or a later one |
+| `host-dossier-cli` | The command line, for Linux (x64) | The .NET 10 Runtime or a later one, and OpenSSL 3 |
 
 Each release has three zips and a `SHA256SUMS` file with the checksum of each:
 

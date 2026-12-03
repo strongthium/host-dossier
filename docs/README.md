@@ -11,7 +11,7 @@ Every page of the window, every option of the command line, what each part of th
 ## The short version
 
 ```
-1. Download host-dossier.exe from the latest release (it needs the .NET 10 Desktop Runtime).
+1. Download host-dossier.exe from the latest release (it needs the .NET 10 Desktop Runtime or a later one).
 2. Start it, type a domain or an IP address in the box at the top, and press Enter.
 3. Read Overview, then whichever page down the side has a dot beside it.
 
